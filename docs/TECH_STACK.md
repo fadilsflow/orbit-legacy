@@ -1,0 +1,2 @@
+# Stack
+Electron, electron-vite, React 19, TypeScript, Vite, Tailwind v4, shadcn/ui, TanStack Router/Query/Virtual/Table, Zustand, React Hook Form, Lucide, xterm.js with WebGL fallback, node-pty, Node runtime, Git CLI, SQLite (better-sqlite3 candidate), Bun/Hono, PostgreSQL, Drizzle, Better Auth, Zod, Pino, S3-compatible storage, Bun workspaces, Turborepo, Biome, Vitest, Playwright, Docker Compose, Caddy. Pin compatible versions after spike; Electron native ABI rebuild and OS support must be verified. Bun manages workspace tooling, not Electron native runtime.

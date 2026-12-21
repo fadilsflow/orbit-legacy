@@ -1,0 +1,1 @@
+Read AGENTS.md, TASK.md and relevant docs. Execute Phase 00 only using real integrations. Record actual verification results in docs/SPIKE_REPORT.md. Update TASK.md only for verified tasks. Stop at unresolved architecture blockers or when Phase 00 acceptance is met.
