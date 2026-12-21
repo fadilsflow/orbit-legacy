@@ -1,0 +1,22 @@
+{
+  "name": "@orbit/desktop",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@orbit/app": "workspace:*",
+    "@orbit/ui": "workspace:*",
+    "@orbit/contracts": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@orbit/runtime": "workspace:*",
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
+    "lucide-react": "1.94.0"
+  },
+  "imports": {
+    "#components/*": "./src/renderer/components/*.tsx",
+    "#hooks/*": "./src/renderer/hooks/*.ts",
+    "#lib/*": "./src/renderer/lib/*.ts"
+  }
+}

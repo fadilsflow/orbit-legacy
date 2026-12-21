@@ -1,46 +1,50 @@
 # Implementation backlog
-All tasks unverified. Start Phase 00 only. Each phase requires actual tests, documented limitations and working deliverable before advancing. Target 6 weeks aggressive; 180h base +20% =216h, 7.2 weeks at 30h/week; research data collection excluded.
+Unchecked tasks are unverified. Proceed one phase at a time. Each phase requires actual tests, documented limitations and working deliverable before advancing. Target 6 weeks aggressive; 180h base +20% =216h, 7.2 weeks at 30h/week; research data collection excluded.
 
 ## Phase 00 Technical spike
-- [ ] 00-01 Electron React build
-- [ ] 00-02 node-pty interactive shell
-- [ ] 00-03 xterm I/O resize
-- [ ] 00-04 SQLite native persistence
-- [ ] 00-05 Codex real structured session
+- [x] 00-01 Electron React build
+- [x] 00-02 node-pty interactive shell
+- [x] 00-03 xterm I/O resize
+- [x] 00-04 SQLite native persistence
+- [x] 00-05 Codex real structured session
 - [ ] 00-06 Claude real structured session
-- [ ] 00-07 runtime process isolation
-- [ ] 00-08 native production packaging
+- [x] 00-07 runtime process isolation
+- [x] 00-08 native production packaging
 
 ## Phase 01 Foundation
-- [ ] 01-01 Bun monorepo
-- [ ] 01-02 TypeScript Biome checks
-- [ ] 01-03 shared contracts
-- [ ] 01-04 design tokens
-- [ ] 01-05 app shell
-- [ ] 01-06 project navigation
-- [ ] 01-07 settings shell
-- [ ] 01-08 typed IPC
-- [ ] 01-09 SQLite migrations
+- [x] 01-01 Bun monorepo
+- [x] 01-02 TypeScript Biome checks
+- [x] 01-03 shared contracts
+- [x] 01-04 design tokens
+- [x] 01-04a Read official shadcn docs; configure shared UI package, components.json, aliases, exports and Tailwind v4 source discovery
+- [x] 01-04b Configure official shadcn skills/MCP where supported; document unsupported environments
+- [x] 01-04c Install and compose official primitives for shell, navigation, panels, forms and feedback; verify Electron and browser builds
+- [x] 01-04d Validate theme, keyboard/focus, accessibility and prototype fidelity
+- [x] 01-05 app shell
+- [x] 01-06 project navigation
+- [x] 01-07 settings shell
+- [x] 01-08 typed IPC
+- [x] 01-09 SQLite migrations
 
 ## Phase 02 Core ADE
-- [ ] 02-01 local projects
-- [ ] 02-02 repository detection
-- [ ] 02-03 terminal manager
-- [ ] 02-04 tabs and splits
-- [ ] 02-05 provider registry
-- [ ] 02-06 Codex adapter
+- [x] 02-01 local projects
+- [x] 02-02 repository detection
+- [x] 02-03 terminal manager
+- [x] 02-04 tabs and splits
+- [x] 02-05 provider registry
+- [x] 02-06 Codex adapter
 - [ ] 02-07 Claude adapter
-- [ ] 02-08 generic CLI
-- [ ] 02-09 structured chat
-- [ ] 02-10 session lifecycle
-- [ ] 02-11 parallel sessions
-- [ ] 02-12 history
-- [ ] 02-13 approvals
-- [ ] 02-14 Git status and diff
-- [ ] 02-15 worktrees
-- [ ] 02-16 notes and next action
-- [ ] 02-17 reconnect and resume
-- [ ] 02-18 provider settings
+- [x] 02-08 generic CLI
+- [x] 02-09 structured chat
+- [x] 02-10 session lifecycle
+- [x] 02-11 parallel sessions
+- [x] 02-12 history
+- [x] 02-13 approvals
+- [x] 02-14 Git status and diff
+- [x] 02-15 worktrees
+- [x] 02-16 notes and next action
+- [x] 02-17 reconnect and resume
+- [x] 02-18 provider settings
 
 ## Phase 03 Connected workspace
 - [ ] 03-01 Hono API
@@ -79,6 +83,7 @@ All tasks unverified. Start Phase 00 only. Each phase requires actual tests, doc
 
 ## Phase 05 Hardening
 - [ ] 05-01 E2E
+- [ ] 05-01a UI design-system audit: duplicate primitives, theme, accessibility, responsive layouts and prototype fidelity
 - [ ] 05-02 tenant isolation
 - [ ] 05-03 Electron audit
 - [ ] 05-04 credential verification

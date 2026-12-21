@@ -1,0 +1,3 @@
+[mcp_servers.shadcn]
+command = "bun"
+args = ["x", "--no-install", "shadcn", "mcp", "--cwd", "apps/web"]

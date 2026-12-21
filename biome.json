@@ -1,0 +1,157 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": {
+    "includes": [
+      "apps/**",
+      "packages/**",
+      "tests/**",
+      "biome.json",
+      "electron.vite.config.ts",
+      "package.json",
+      "playwright.config.ts",
+      "tsconfig.json",
+      "!!**/dist",
+      "!!**/node_modules",
+      "!!**/out",
+      "!!**/release"
+    ]
+  },
+  "formatter": {
+    "indentStyle": "space"
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "overrides": [
+    {
+      "includes": [
+        "apps/desktop/src/renderer/**",
+        "apps/web/src/**",
+        "packages/app/src/**",
+        "packages/ui/src/**"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "electron",
+                      "electron/**",
+                      "node:*",
+                      "node-pty",
+                      "better-sqlite3",
+                      "@orbit/runtime",
+                      "@orbit/runtime/**",
+                      "@orbit/local-storage",
+                      "@orbit/local-storage/**",
+                      "**/runtime/src/**",
+                      "**/local-storage/src/**",
+                      "@orbit/git",
+                      "@orbit/git/**",
+                      "@orbit/providers",
+                      "@orbit/providers/**",
+                      "**/git/src/**",
+                      "**/providers/src/**"
+                    ],
+                    "message": "Use a platform adapter or a platform-independent contract in renderer code."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/runtime/src/**",
+        "packages/local-storage/src/**",
+        "packages/providers/src/**",
+        "packages/git/src/**"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "react",
+                      "react/**",
+                      "react-dom",
+                      "react-dom/**",
+                      "electron",
+                      "electron/**",
+                      "@orbit/ui",
+                      "@orbit/ui/**",
+                      "@orbit/app",
+                      "@orbit/app/**"
+                    ],
+                    "message": "Keep local storage, runtime and contracts independent of Electron and React."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/contracts/src/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "react",
+                      "react/**",
+                      "react-dom",
+                      "react-dom/**",
+                      "electron",
+                      "electron/**",
+                      "@orbit/ui",
+                      "@orbit/ui/**",
+                      "@orbit/app",
+                      "@orbit/app/**",
+                      "node:*",
+                      "node-pty",
+                      "better-sqlite3",
+                      "@orbit/runtime",
+                      "@orbit/runtime/**",
+                      "@orbit/local-storage",
+                      "@orbit/local-storage/**",
+                      "@orbit/git",
+                      "@orbit/git/**",
+                      "@orbit/providers",
+                      "@orbit/providers/**",
+                      "**/git/src/**",
+                      "**/providers/src/**"
+                    ],
+                    "message": "Keep shared contracts platform-independent."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@orbit/runtime",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@orbit/contracts": "workspace:*",
+    "@orbit/local-storage": "workspace:*",
+    "node-pty": "1.1.0",
+    "zod": "4.6.7",
+    "@orbit/git": "workspace:*",
+    "@orbit/providers": "workspace:*"
+  },
+  "exports": {
+    "./entry": "./src/index.ts"
+  }
+}

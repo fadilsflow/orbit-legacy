@@ -1,0 +1,13 @@
+{
+  "name": "@orbit/local-storage",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@orbit/contracts": "workspace:*",
+    "better-sqlite3": "13.2.0"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@orbit/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@orbit/app": "workspace:*",
+    "@orbit/ui": "workspace:*",
+    "@orbit/contracts": "workspace:*",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "imports": {
+    "#components/*": "./src/components/*.tsx",
+    "#hooks/*": "./src/hooks/*.ts",
+    "#lib/*": "./src/lib/*.ts"
+  }
+}

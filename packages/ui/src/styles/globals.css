@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter/wght.css";
+@source "../";
+@source "../../../app/src";
+@source "../../../../apps/desktop/src/renderer";
+@source "../../../../apps/web/src";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: Menlo, Consolas, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--foreground);
+  --color-sidebar-primary: var(--primary);
+  --color-sidebar-primary-foreground: var(--primary-foreground);
+  --color-sidebar-accent: var(--accent);
+  --color-sidebar-accent-foreground: var(--accent-foreground);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--ring);
+  --color-success: var(--success);
+  --color-terminal: var(--terminal);
+  --color-terminal-foreground: var(--terminal-foreground);
+}
+
+:root {
+  color-scheme: light;
+  --radius: 8px;
+  --background: #fbfbfc;
+  --foreground: #1f232b;
+  --card: #ffffff;
+  --primary: #242832;
+  --primary-foreground: #ffffff;
+  --muted: #f0f1f4;
+  --muted-foreground: #565e6b;
+  --accent: #e8edf8;
+  --accent-foreground: #214ba7;
+  --destructive: #a52b3b;
+  --border: #dfe2e8;
+  --input: #8892a1;
+  --ring: #265ad9;
+  --sidebar: #f5f6f8;
+  --success: #127658;
+  --terminal: #fdfdfe;
+  --terminal-foreground: #1f232b;
+  --terminal-cursor: #265ad9;
+  --terminal-selection: #dce6ff;
+  --terminal-black: #23272f;
+  --terminal-red: #a52b3b;
+  --terminal-green: #127658;
+  --terminal-yellow: #8b510d;
+  --terminal-blue: #265ad9;
+  --terminal-magenta: #7948a5;
+  --terminal-cyan: #086879;
+  --terminal-white: #545d6b;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --background: #15171c;
+  --foreground: #e9ebf0;
+  --card: #1c1f27;
+  --primary: #c7d6fd;
+  --primary-foreground: #18243e;
+  --muted: #252933;
+  --muted-foreground: #b0b7c6;
+  --accent: #253451;
+  --accent-foreground: #d6e3ff;
+  --destructive: #ffabae;
+  --border: #383e4b;
+  --input: #6c778b;
+  --ring: #9db8ff;
+  --sidebar: #191c23;
+  --success: #67d9af;
+  --terminal: #111215;
+  --terminal-foreground: #edf0f5;
+  --terminal-cursor: #9db8ff;
+  --terminal-selection: #323f59;
+  --terminal-black: #a5adbb;
+  --terminal-red: #ffabae;
+  --terminal-green: #67d9af;
+  --terminal-yellow: #f1ca8a;
+  --terminal-blue: #9db8ff;
+  --terminal-magenta: #dfb9ff;
+  --terminal-cyan: #81d8e7;
+  --terminal-white: #edf0f5;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  button:not(:disabled),
+  [role="menuitem"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
+}
+
+:root[data-reduce-motion="true"] *,
+:root[data-reduce-motion="true"] *::before,
+:root[data-reduce-motion="true"] *::after {
+  animation-duration: 0.01ms;
+  transition-duration: 0.01ms;
+  scroll-behavior: auto;
+}

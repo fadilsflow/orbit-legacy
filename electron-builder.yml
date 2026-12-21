@@ -1,0 +1,18 @@
+appId: dev.orbit.desktop.spike
+productName: Orbit Spike
+directories:
+  output: release
+files:
+  - out/**/*
+extraResources:
+  - from: third-party-licenses/t3code.txt
+    to: licenses/t3code.txt
+asarUnpack:
+  - "**/node_modules/node-pty/**"
+  - "**/node_modules/better-sqlite3/**"
+npmRebuild: false
+mac:
+  target: zip
+  identity: "-"
+  hardenedRuntime: false
+  notarize: false
